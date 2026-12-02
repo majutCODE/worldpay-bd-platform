@@ -1,22 +1,7 @@
 {
- "fetched_at": "2026-12-01T04:48+00:00",
+ "fetched_at": "2026-12-02T03:13+00:00",
  "failures": [],
  "events": [
-  {
-   "title": "Digital Finance Executive Connect",
-   "start": "2026-12-01T17:00+00:00",
-   "end": "2026-12-01T20:00+00:00",
-   "city": "London",
-   "venue": "",
-   "url": "https://lu.ma/nd2ieanm",
-   "source": "Luma",
-   "organiser": "The Vault",
-   "verticals": [
-    "crypto"
-   ],
-   "online": false,
-   "image": "https://images.lumacdn.com/uploads/gf/e88cd0c9-fb2e-4ab5-beb6-0dfc70f0bfe5.png"
-  },
   {
    "title": "Tokenization was the Beginning. Agentic Capital Markets is the endgame",
    "start": "2026-12-02T15:00+00:00",
@@ -214,6 +199,22 @@
    "image": ""
   },
   {
+   "title": "The Jumpers Pub Quiz",
+   "start": "2026-12-14T19:00+00:00",
+   "end": "2026-12-14T21:00+00:00",
+   "city": "London",
+   "venue": "The Harlequin",
+   "url": "https://lu.ma/o12zbni7",
+   "source": "Luma",
+   "organiser": "The Harlequin* Pub Quiz",
+   "verticals": [
+    "gaming",
+    "lottery"
+   ],
+   "online": false,
+   "image": "https://images.lumacdn.com/uploads/ak/d5ff025a-674b-453e-9d17-3bb0a099925b.jpg"
+  },
+  {
    "title": "The Nativity Pub Quiz",
    "start": "2026-12-21T19:00+00:00",
    "end": "2026-12-21T21:00+00:00",
@@ -243,6 +244,21 @@
    ],
    "online": false,
    "image": "https://images.lumacdn.com/uploads/3o/a0f3d083-ded9-49f9-8059-df8218ea9f5d.png"
+  },
+  {
+   "title": "BitDevs - Socratic Seminar #56",
+   "start": "2027-01-27T18:40+00:00",
+   "end": "2027-01-27T21:00+00:00",
+   "city": "London",
+   "venue": "Antidote",
+   "url": "https://lu.ma/antidote-1dic",
+   "source": "Luma",
+   "organiser": "Antidote Events",
+   "verticals": [
+    "crypto"
+   ],
+   "online": false,
+   "image": "https://images.lumacdn.com/uploads/o4/30a459d3-91e1-429f-b4c9-bbeced5cc8b0.webp"
   },
   {
    "title": "Smart Strategies Digital Assets London - Alleviate Your Fear of Earning Yield Onchain",
