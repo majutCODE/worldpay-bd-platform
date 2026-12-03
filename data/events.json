@@ -1,37 +1,7 @@
 {
- "fetched_at": "2026-12-02T03:13+00:00",
+ "fetched_at": "2026-12-03T07:57+00:00",
  "failures": [],
  "events": [
-  {
-   "title": "Tokenization was the Beginning. Agentic Capital Markets is the endgame",
-   "start": "2026-12-02T15:00+00:00",
-   "end": "",
-   "city": "London",
-   "venue": "",
-   "url": "https://www.meetup.com/lfdt-london/events/317457143/",
-   "source": "Meetup",
-   "organiser": "LFDT London",
-   "verticals": [
-    "crypto"
-   ],
-   "online": true,
-   "image": ""
-  },
-  {
-   "title": "Antidote Presents: News Night",
-   "start": "2026-12-02T18:30+00:00",
-   "end": "2026-12-02T20:00+00:00",
-   "city": "London",
-   "venue": "Antidote",
-   "url": "https://lu.ma/antidote-37wg",
-   "source": "Luma",
-   "organiser": "Antidote Events",
-   "verticals": [
-    "crypto"
-   ],
-   "online": false,
-   "image": "https://images.lumacdn.com/uploads/kv/fcc1c747-dbd5-40cf-9095-d6c7c68c4ea9.png"
-  },
   {
    "title": "Blockchain Meetup - Social Good On Chain",
    "start": "2026-12-03T19:30+00:00",
@@ -46,6 +16,21 @@
    ],
    "online": true,
    "image": ""
+  },
+  {
+   "title": "Superteam NL Co-Working Friday & Skating",
+   "start": "2026-12-04T09:00+00:00",
+   "end": "2026-12-04T16:00+00:00",
+   "city": "Amsterdam",
+   "venue": "MINA Gallery & Cafe",
+   "url": "https://lu.ma/eg1uy6jl",
+   "source": "Luma",
+   "organiser": "Superteam NL",
+   "verticals": [
+    "crypto"
+   ],
+   "online": false,
+   "image": "https://images.lumacdn.com/uploads/5b/4bb9a4d4-0d94-420f-92e6-53a4612ec909.jpg"
   },
   {
    "title": "The Elf Pub Quiz",
@@ -213,6 +198,21 @@
    ],
    "online": false,
    "image": "https://images.lumacdn.com/uploads/ak/d5ff025a-674b-453e-9d17-3bb0a099925b.jpg"
+  },
+  {
+   "title": "Xmas Drinks in Amsterdam by Utila & Visa",
+   "start": "2026-12-21T17:00+00:00",
+   "end": "2026-12-21T20:00+00:00",
+   "city": "Amsterdam",
+   "venue": "Amsterdam",
+   "url": "https://lu.ma/utila-visa-drinks",
+   "source": "Luma",
+   "organiser": "Utila",
+   "verticals": [
+    "crypto"
+   ],
+   "online": false,
+   "image": "https://images.lumacdn.com/uploads/ym/68e9b954-17f1-4364-989f-09cb6b98e690.png"
   },
   {
    "title": "The Nativity Pub Quiz",
