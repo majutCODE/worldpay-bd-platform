@@ -19,6 +19,10 @@
 "date": "2026-06-25",
 "estimated": true
 },
+"CASP|15952NXFLWB1QYSKWD83": {
+"date": "2026-12-04",
+"estimated": false
+},
 "CASP|213800186TP6OZSHUV17": {
 "date": "2026-09-29",
 "estimated": true
@@ -415,6 +419,10 @@
 "date": "2026-08-03",
 "estimated": true
 },
+"CASP|5299005E4SU83YHLHL56": {
+"date": "2026-12-04",
+"estimated": false
+},
 "CASP|5299005I4LYIFW7GKB54": {
 "date": "2026-05-28",
 "estimated": true
@@ -614,6 +622,10 @@
 "CASP|529900HNOAA1KXQJUQ27": {
 "date": "2026-03-02",
 "estimated": true
+},
+"CASP|529900I6NFVCRTLD7B50": {
+"date": "2026-12-04",
+"estimated": false
 },
 "CASP|529900IAZ7K53LG7BT89": {
 "date": "2026-08-04",
@@ -826,6 +838,10 @@
 "CASP|529900WKXS5ZPJY9W498": {
 "date": "2026-06-22",
 "estimated": true
+},
+"CASP|529900WTMHHSYRG84I14": {
+"date": "2026-12-04",
+"estimated": false
 },
 "CASP|529900X4PRL0DZNPT990": {
 "date": "2026-06-18",
@@ -1287,6 +1303,10 @@
 "date": "2026-06-30",
 "estimated": true
 },
+"CASP|959800WLXH5KKCUFVT52": {
+"date": "2026-12-04",
+"estimated": false
+},
 "CASP|9695000VFDEG5Z4JIY48": {
 "date": "2026-07-24",
 "estimated": true
@@ -1294,6 +1314,10 @@
 "CASP|9695001LQMTTVPIIQI05": {
 "date": "2026-07-28",
 "estimated": true
+},
+"CASP|9695001QQ8Y9VMBBQP62": {
+"date": "2026-12-04",
+"estimated": false
 },
 "CASP|96950023SCR9X9F3L662": {
 "date": "2025-06-23",
@@ -1643,6 +1667,10 @@
 "date": "2026-06-03",
 "estimated": true
 },
+"CASP|984500O2FC6A6ADE7B61": {
+"date": "2026-12-04",
+"estimated": false
+},
 "CASP|K8MS7FD7N5Z2WQ51AZ71": {
 "date": "2026-03-07",
 "estimated": true
@@ -1654,6 +1682,10 @@
 "CASP|bcashsocieteanonyme": {
 "date": "2026-07-01",
 "estimated": true
+},
+"CASP|bifinanceeood": {
+"date": "2026-12-04",
+"estimated": false
 },
 "CASP|capitalwalletgreecesa": {
 "date": "2026-07-23",
