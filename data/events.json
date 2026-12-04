@@ -1,22 +1,7 @@
 {
- "fetched_at": "2026-12-03T07:57+00:00",
+ "fetched_at": "2026-12-04T15:09+00:00",
  "failures": [],
  "events": [
-  {
-   "title": "Blockchain Meetup - Social Good On Chain",
-   "start": "2026-12-03T19:30+00:00",
-   "end": "",
-   "city": "London",
-   "venue": "",
-   "url": "https://www.meetup.com/causevest-crypto-bootcamp-and-investment-club/events/317298867/",
-   "source": "Meetup",
-   "organiser": "Blockchains For Good Crypto Bootcamp and Investment Club",
-   "verticals": [
-    "crypto"
-   ],
-   "online": true,
-   "image": ""
-  },
   {
    "title": "Superteam NL Co-Working Friday & Skating",
    "start": "2026-12-04T09:00+00:00",
@@ -79,6 +64,21 @@
    "image": "https://images.lumacdn.com/uploads/9d/45b4e33e-93e2-4a6a-971d-5210b721ffae.png"
   },
   {
+   "title": "Digital Money & Markets Forum",
+   "start": "2026-12-10T12:00+00:00",
+   "end": "2026-12-10T17:00+00:00",
+   "city": "Amsterdam",
+   "venue": "",
+   "url": "https://lu.ma/4vjyy6fy",
+   "source": "Luma",
+   "organiser": "BCNL Foundation",
+   "verticals": [
+    "crypto"
+   ],
+   "online": false,
+   "image": "https://images.lumacdn.com/uploads/pg/05cdee90-0f1a-4713-b9fb-381f8f2fbd4b.png"
+  },
+  {
    "title": "House of Sol Workshops: Privacy on Solana for Institutions: SRI x Helius",
    "start": "2026-12-10T13:00+00:00",
    "end": "2026-12-10T15:00+00:00",
@@ -122,21 +122,6 @@
    ],
    "online": false,
    "image": "https://images.lumacdn.com/uploads/yt/ca6fd41a-7d2e-4151-b92d-3cc1c53885e8.jpg"
-  },
-  {
-   "title": "House of Sol: Christmas Party",
-   "start": "2026-12-11T18:00+00:00",
-   "end": "2026-12-11T22:00+00:00",
-   "city": "London",
-   "venue": "",
-   "url": "https://lu.ma/hos-christmas",
-   "source": "Luma",
-   "organiser": "House of Sol",
-   "verticals": [
-    "crypto"
-   ],
-   "online": false,
-   "image": "https://images.lumacdn.com/uploads/dq/7bd042aa-281b-491a-a975-8ea3070c3a19.png"
   },
   {
    "title": "Crypto curious regular meetup",
@@ -198,6 +183,21 @@
    ],
    "online": false,
    "image": "https://images.lumacdn.com/uploads/ak/d5ff025a-674b-453e-9d17-3bb0a099925b.jpg"
+  },
+  {
+   "title": "Scent & Ritual",
+   "start": "2026-12-15T17:00+00:00",
+   "end": "2026-12-15T19:00+00:00",
+   "city": "Amsterdam",
+   "venue": "Flow Community Studio",
+   "url": "https://lu.ma/butwamif",
+   "source": "Luma",
+   "organiser": "High Society Events",
+   "verticals": [
+    "crypto"
+   ],
+   "online": false,
+   "image": "https://images.lumacdn.com/uploads/zl/b44359c6-470c-476b-9ff7-b483fe33f82a.jpg"
   },
   {
    "title": "Xmas Drinks in Amsterdam by Utila & Visa",
@@ -306,6 +306,21 @@
    "image": "https://images.lumacdn.com/uploads/wa/1d4c69e9-6a22-4f90-b3d5-7e8e0365deec.png"
   },
   {
+   "title": "Roundtable (Members Only): The New Rulebook for Crypto-Assets: GRC Strategies for MiCA and DORA",
+   "start": "2027-02-04T14:00+00:00",
+   "end": "2027-02-04T16:30+00:00",
+   "city": "Amsterdam",
+   "venue": "Berghauser Pont BV",
+   "url": "https://lu.ma/Roundtable-HFA",
+   "source": "Luma",
+   "organiser": "Holland Fintech Association",
+   "verticals": [
+    "crypto"
+   ],
+   "online": false,
+   "image": "https://images.lumacdn.com/event-covers/w9/1d3749dc-3b1f-47dd-9cc2-b18b89fff4da.png"
+  },
+  {
    "title": "Off the Beaten Vine: CWC wine tasting",
    "start": "2027-02-11T17:30+00:00",
    "end": "2027-02-11T20:00+00:00",
@@ -379,21 +394,6 @@
    ],
    "online": false,
    "image": "https://images.lumacdn.com/uploads/3o/a0f3d083-ded9-49f9-8059-df8218ea9f5d.png"
-  },
-  {
-   "title": "The MiCA Table @ Amsterdam 🇳🇱",
-   "start": "2027-05-19T17:30+00:00",
-   "end": "2027-05-19T20:30+00:00",
-   "city": "Amsterdam",
-   "venue": "Amsterdam",
-   "url": "https://lu.ma/mz5412kw",
-   "source": "Luma",
-   "organiser": "Capvise Global",
-   "verticals": [
-    "crypto"
-   ],
-   "online": false,
-   "image": "https://images.lumacdn.com/uploads/0w/06b8b622-0e5b-4198-8b04-f9d99794ee2e.png"
   },
   {
    "title": "Impact Amsterdam",
