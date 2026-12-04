@@ -1,22 +1,7 @@
 {
- "fetched_at": "2026-12-04T15:09+00:00",
+ "fetched_at": "2026-12-04T22:05+00:00",
  "failures": [],
  "events": [
-  {
-   "title": "Superteam NL Co-Working Friday & Skating",
-   "start": "2026-12-04T09:00+00:00",
-   "end": "2026-12-04T16:00+00:00",
-   "city": "Amsterdam",
-   "venue": "MINA Gallery & Cafe",
-   "url": "https://lu.ma/eg1uy6jl",
-   "source": "Luma",
-   "organiser": "Superteam NL",
-   "verticals": [
-    "crypto"
-   ],
-   "online": false,
-   "image": "https://images.lumacdn.com/uploads/5b/4bb9a4d4-0d94-420f-92e6-53a4612ec909.jpg"
-  },
   {
    "title": "The Elf Pub Quiz",
    "start": "2026-12-07T19:00+00:00",
@@ -109,21 +94,6 @@
    "image": ""
   },
   {
-   "title": "CWC x Sosoul: A Breathwork Evening",
-   "start": "2026-12-10T18:30+00:00",
-   "end": "2026-12-10T21:00+00:00",
-   "city": "Amsterdam",
-   "venue": "SØSOUL Inner Sanctuary",
-   "url": "https://lu.ma/tcj68hdu",
-   "source": "Luma",
-   "organiser": "Crypto Women Collective",
-   "verticals": [
-    "crypto"
-   ],
-   "online": false,
-   "image": "https://images.lumacdn.com/uploads/yt/ca6fd41a-7d2e-4151-b92d-3cc1c53885e8.jpg"
-  },
-  {
    "title": "Crypto curious regular meetup",
    "start": "2026-12-11T18:30+00:00",
    "end": "",
@@ -155,7 +125,7 @@
   },
   {
    "title": "CryptoMondays London",
-   "start": "2026-12-14T18:30+00:00",
+   "start": "2026-12-14T18:00+00:00",
    "end": "",
    "city": "London",
    "venue": "",
@@ -167,6 +137,21 @@
    ],
    "online": false,
    "image": ""
+  },
+  {
+   "title": "The Future of Giving: From Donations to Real-World Impact",
+   "start": "2026-12-14T18:30+00:00",
+   "end": "2026-12-14T21:30+00:00",
+   "city": "London",
+   "venue": "",
+   "url": "https://lu.ma/93tu663n",
+   "source": "Luma",
+   "organiser": "CryptoMondays London",
+   "verticals": [
+    "crypto"
+   ],
+   "online": false,
+   "image": "https://images.lumacdn.com/uploads/ko/ad439c45-3cd0-493d-9ba2-ce17077263c7.png"
   },
   {
    "title": "The Jumpers Pub Quiz",
@@ -183,21 +168,6 @@
    ],
    "online": false,
    "image": "https://images.lumacdn.com/uploads/ak/d5ff025a-674b-453e-9d17-3bb0a099925b.jpg"
-  },
-  {
-   "title": "Scent & Ritual",
-   "start": "2026-12-15T17:00+00:00",
-   "end": "2026-12-15T19:00+00:00",
-   "city": "Amsterdam",
-   "venue": "Flow Community Studio",
-   "url": "https://lu.ma/butwamif",
-   "source": "Luma",
-   "organiser": "High Society Events",
-   "verticals": [
-    "crypto"
-   ],
-   "online": false,
-   "image": "https://images.lumacdn.com/uploads/zl/b44359c6-470c-476b-9ff7-b483fe33f82a.jpg"
   },
   {
    "title": "Xmas Drinks in Amsterdam by Utila & Visa",
