@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T22:05+00:00",
+ "fetched_at": "2026-12-05T15:49+00:00",
  "failures": [],
  "events": [
   {
@@ -199,6 +199,21 @@
    ],
    "online": false,
    "image": "https://images.lumacdn.com/uploads/2j/f2e73137-34bc-4460-bf7b-898b054212c0.jpg"
+  },
+  {
+   "title": "Park Lane Speed Dating & Casino Mixer (ages 26-36 & 37-52)",
+   "start": "2027-01-16T19:30+00:00",
+   "end": "",
+   "city": "London",
+   "venue": "",
+   "url": "https://www.meetup.com/london-social-society/events/317701982/",
+   "source": "Meetup",
+   "organiser": "London Social Society",
+   "verticals": [
+    "gaming"
+   ],
+   "online": false,
+   "image": ""
   },
   {
    "title": "Crypto Drinks - Amsterdam",
