@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T15:50+00:00",
+ "fetched_at": "2026-12-07T19:59+00:00",
  "failures": [],
  "events": [
   {
@@ -168,21 +168,6 @@
    ],
    "online": false,
    "image": "https://images.lumacdn.com/uploads/ak/d5ff025a-674b-453e-9d17-3bb0a099925b.jpg"
-  },
-  {
-   "title": "Small Model, Big Result: A Hands-on Workshop with Nebius Token Factory",
-   "start": "2026-12-15T16:00+00:00",
-   "end": "2026-12-15T20:00+00:00",
-   "city": "London",
-   "venue": "11 Westferry Circus",
-   "url": "https://lu.ma/e4bx90xo",
-   "source": "Luma",
-   "organiser": "Innovators Guild",
-   "verticals": [
-    "crypto"
-   ],
-   "online": false,
-   "image": "https://images.lumacdn.com/uploads/jx/ff2b1ce0-847a-4870-9e69-c911094f6ea0.jpg"
   },
   {
    "title": "Xmas Drinks in Amsterdam by Utila & Visa",
