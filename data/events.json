@@ -1,23 +1,7 @@
 {
- "fetched_at": "2026-12-07T19:59+00:00",
+ "fetched_at": "2026-12-08T03:40+00:00",
  "failures": [],
  "events": [
-  {
-   "title": "The Elf Pub Quiz",
-   "start": "2026-12-07T19:00+00:00",
-   "end": "2026-12-07T21:00+00:00",
-   "city": "London",
-   "venue": "The Harlequin",
-   "url": "https://lu.ma/yvjhn5xg",
-   "source": "Luma",
-   "organiser": "The Harlequin* Pub Quiz",
-   "verticals": [
-    "gaming",
-    "lottery"
-   ],
-   "online": false,
-   "image": "https://images.lumacdn.com/uploads/gh/d2f71752-23ee-4834-abd4-ae9f498fa387.jpg"
-  },
   {
    "title": "The W3B Club : The 2027 Outlook for Web3: Funding, Infra Trends & Regulatory Roadmaps",
    "start": "2026-12-09T18:00+00:00",
