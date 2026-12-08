@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T03:40+00:00",
+ "fetched_at": "2026-12-08T18:53+00:00",
  "failures": [],
  "events": [
   {
@@ -76,6 +76,21 @@
    ],
    "online": true,
    "image": ""
+  },
+  {
+   "title": "SAIN Amsterdam Discussion Group - Has AI broken cryptography?",
+   "start": "2026-12-11T16:30+00:00",
+   "end": "2026-12-11T17:30+00:00",
+   "city": "Amsterdam",
+   "venue": "Science Park 904",
+   "url": "https://lu.ma/3iu0o9af",
+   "source": "Luma",
+   "organiser": "SAIN Amsterdam",
+   "verticals": [
+    "crypto"
+   ],
+   "online": false,
+   "image": "https://images.lumacdn.com/uploads/r6/d0416894-dcb3-4b64-8cfe-dc2fbce0be73.png"
   },
   {
    "title": "Crypto curious regular meetup",
@@ -185,6 +200,21 @@
    "image": "https://images.lumacdn.com/uploads/2j/f2e73137-34bc-4460-bf7b-898b054212c0.jpg"
   },
   {
+   "title": "Park Lane Speed Dating & Casino Mixer (ages 26-36 & 37-52)",
+   "start": "2027-01-16T19:30+00:00",
+   "end": "",
+   "city": "London",
+   "venue": "",
+   "url": "https://www.meetup.com/london-social-society/events/317701982/",
+   "source": "Meetup",
+   "organiser": "London Social Society",
+   "verticals": [
+    "gaming"
+   ],
+   "online": false,
+   "image": ""
+  },
+  {
    "title": "All In: Speed Dating at the Park Lane Casino",
    "start": "2027-01-16T19:30+00:00",
    "end": "",
@@ -276,11 +306,11 @@
   },
   {
    "title": "Roundtable (Members Only): The New Rulebook for Crypto-Assets: GRC Strategies for MiCA and DORA",
-   "start": "2027-02-04T14:00+00:00",
-   "end": "2027-02-04T16:30+00:00",
+   "start": "2027-02-04T15:00+00:00",
+   "end": "2027-02-04T17:00+00:00",
    "city": "Amsterdam",
    "venue": "Berghauser Pont BV",
-   "url": "https://lu.ma/Roundtable-HFA",
+   "url": "https://lu.ma/Roundtable-Anove",
    "source": "Luma",
    "organiser": "Holland Fintech Association",
    "verticals": [
@@ -348,6 +378,21 @@
    ],
    "online": false,
    "image": "https://images.lumacdn.com/uploads/nl/b944c868-d906-45c4-8a68-839ac64387bc.jpg"
+  },
+  {
+   "title": "Crypto For Good Conference 2027",
+   "start": "2027-03-22T08:30+00:00",
+   "end": "2027-03-22T19:00+00:00",
+   "city": "London",
+   "venue": "The Leadenhall Building",
+   "url": "https://lu.ma/bz8j332x",
+   "source": "Luma",
+   "organiser": "Personal",
+   "verticals": [
+    "crypto"
+   ],
+   "online": false,
+   "image": "https://images.lumacdn.com/gallery-images/image-gen/invites/campsite-2026-11-09-invite-13.png"
   },
   {
    "title": "Crypto Drinks - Amsterdam",
