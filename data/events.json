@@ -1,22 +1,7 @@
 {
- "fetched_at": "2026-12-08T18:53+00:00",
+ "fetched_at": "2026-12-09T21:27+00:00",
  "failures": [],
  "events": [
-  {
-   "title": "The W3B Club : The 2027 Outlook for Web3: Funding, Infra Trends & Regulatory Roadmaps",
-   "start": "2026-12-09T18:00+00:00",
-   "end": "2026-12-09T21:00+00:00",
-   "city": "London",
-   "venue": "London",
-   "url": "https://lu.ma/461khtwo",
-   "source": "Luma",
-   "organiser": "The W3B Club",
-   "verticals": [
-    "crypto"
-   ],
-   "online": false,
-   "image": "https://images.lumacdn.com/event-covers/zz/7463fd85-a270-4f21-a973-daf9e9350725"
-  },
   {
    "title": "Build Your First Onchain App: Prompts + Building with Arc Studio",
    "start": "2026-12-09T18:30+00:00",
@@ -123,6 +108,21 @@
    "image": ""
   },
   {
+   "title": "The Future of Giving: From Donations to Real-World Impact",
+   "start": "2026-12-14T18:00+00:00",
+   "end": "2026-12-14T21:00+00:00",
+   "city": "London",
+   "venue": "",
+   "url": "https://lu.ma/93tu663n",
+   "source": "Luma",
+   "organiser": "CryptoMondays London",
+   "verticals": [
+    "crypto"
+   ],
+   "online": false,
+   "image": "https://images.lumacdn.com/uploads/4n/7aa18d5f-b403-42d0-a846-695e9865983f.png"
+  },
+  {
    "title": "CryptoMondays London",
    "start": "2026-12-14T18:00+00:00",
    "end": "",
@@ -136,21 +136,6 @@
    ],
    "online": false,
    "image": ""
-  },
-  {
-   "title": "The Future of Giving: From Donations to Real-World Impact",
-   "start": "2026-12-14T18:30+00:00",
-   "end": "2026-12-14T21:30+00:00",
-   "city": "London",
-   "venue": "",
-   "url": "https://lu.ma/93tu663n",
-   "source": "Luma",
-   "organiser": "CryptoMondays London",
-   "verticals": [
-    "crypto"
-   ],
-   "online": false,
-   "image": "https://images.lumacdn.com/uploads/ko/ad439c45-3cd0-493d-9ba2-ce17077263c7.png"
   },
   {
    "title": "The Jumpers Pub Quiz",
@@ -228,6 +213,21 @@
    ],
    "online": false,
    "image": ""
+  },
+  {
+   "title": "Antidote Presents: News Night",
+   "start": "2027-01-20T18:30+00:00",
+   "end": "2027-01-20T20:00+00:00",
+   "city": "London",
+   "venue": "Antidote",
+   "url": "https://lu.ma/antidote-ukeh",
+   "source": "Luma",
+   "organiser": "Antidote Events",
+   "verticals": [
+    "crypto"
+   ],
+   "online": false,
+   "image": "https://images.lumacdn.com/uploads/kv/fcc1c747-dbd5-40cf-9095-d6c7c68c4ea9.png"
   },
   {
    "title": "Crypto Drinks - Amsterdam",
