@@ -403,6 +403,10 @@
 "date": "2026-08-06",
 "estimated": true
 },
+"CASP|529900306OMJF3XB1F61": {
+"date": "2026-12-10",
+"estimated": false
+},
 "CASP|5299004D2UMCDTD9JG58": {
 "date": "2026-10-30",
 "estimated": false
@@ -611,6 +615,10 @@
 "date": "2026-06-02",
 "estimated": true
 },
+"CASP|529900GVT9FAV11P1I47": {
+"date": "2026-12-10",
+"estimated": false
+},
 "CASP|529900HHCMGEXXJAGA76": {
 "date": "2026-10-23",
 "estimated": false
@@ -803,6 +811,10 @@
 "date": "2026-09-15",
 "estimated": true
 },
+"CASP|529900TN5F016CJ77P03": {
+"date": "2026-12-10",
+"estimated": false
+},
 "CASP|529900TW43QJ0F6TWD45": {
 "date": "2026-11-27",
 "estimated": false
@@ -959,6 +971,10 @@
 "date": "2025-05-16",
 "estimated": true
 },
+"CASP|549300Y04UGQVUFYP625": {
+"date": "2026-12-10",
+"estimated": false
+},
 "CASP|549300Y6TSD1DUCXD871": {
 "date": "2025-11-06",
 "estimated": true
@@ -1022,6 +1038,10 @@
 "CASP|6488C2PNI17093U2YA18": {
 "date": "2026-06-27",
 "estimated": true
+},
+"CASP|6488HYN2NH345I38G641": {
+"date": "2026-12-10",
+"estimated": false
 },
 "CASP|6488O0OC79779MZX1E44": {
 "date": "2026-06-18",
@@ -1427,6 +1447,10 @@
 "date": "2026-09-15",
 "estimated": true
 },
+"CASP|98450007BXF8A6083F77": {
+"date": "2026-12-10",
+"estimated": false
+},
 "CASP|9845000E4A7414709361": {
 "date": "2026-03-04",
 "estimated": true
@@ -1462,6 +1486,10 @@
 "CASP|98450043FB90T6REA408": {
 "date": "2025-12-19",
 "estimated": true
+},
+"CASP|984500457TAB0A3BZ224": {
+"date": "2026-12-10",
+"estimated": false
 },
 "CASP|984500457TABOA3BZ224": {
 "date": "2026-06-25",
@@ -2167,6 +2195,10 @@
 "date": "2026-07-31",
 "estimated": true
 },
+"Non-compliant|flexmarketoption": {
+"date": "2026-12-10",
+"estimated": false
+},
 "Non-compliant|fortevalbit": {
 "date": "2026-05-18",
 "estimated": true
@@ -2330,6 +2362,10 @@
 "Non-compliant|niufo": {
 "date": "2025-11-25",
 "estimated": true
+},
+"Non-compliant|novariscapital": {
+"date": "2026-12-10",
+"estimated": false
 },
 "Non-compliant|ofuyc": {
 "date": "2025-10-20",
@@ -2585,6 +2621,10 @@
 },
 "Non-compliant|xpayglobaluab": {
 "date": "2026-11-11",
+"estimated": false
+},
+"Non-compliant|xrunpelyx": {
+"date": "2026-12-10",
 "estimated": false
 },
 "Non-compliant|xur652": {
