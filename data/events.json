@@ -1,52 +1,7 @@
 {
- "fetched_at": "2026-12-10T05:07+00:00",
+ "fetched_at": "2026-12-10T23:15+00:00",
  "failures": [],
  "events": [
-  {
-   "title": "Digital Money & Markets Forum",
-   "start": "2026-12-10T12:00+00:00",
-   "end": "2026-12-10T17:00+00:00",
-   "city": "Amsterdam",
-   "venue": "",
-   "url": "https://lu.ma/4vjyy6fy",
-   "source": "Luma",
-   "organiser": "BCNL Foundation",
-   "verticals": [
-    "crypto"
-   ],
-   "online": false,
-   "image": "https://images.lumacdn.com/uploads/pg/05cdee90-0f1a-4713-b9fb-381f8f2fbd4b.png"
-  },
-  {
-   "title": "House of Sol Workshops: Privacy on Solana for Institutions: SRI x Helius",
-   "start": "2026-12-10T13:00+00:00",
-   "end": "2026-12-10T15:00+00:00",
-   "city": "London",
-   "venue": "",
-   "url": "https://lu.ma/sg9w8vcx",
-   "source": "Luma",
-   "organiser": "House of Sol",
-   "verticals": [
-    "crypto"
-   ],
-   "online": false,
-   "image": "https://images.lumacdn.com/uploads/pw/a8387047-0b2c-432f-be77-ddce4bd27608.png"
-  },
-  {
-   "title": "ZK Learning Group: Wrap-up 2026, ZK order book matching",
-   "start": "2026-12-10T17:00+00:00",
-   "end": "",
-   "city": "London",
-   "venue": "",
-   "url": "https://www.meetup.com/lfdt-london/events/317272139/",
-   "source": "Meetup",
-   "organiser": "LFDT London",
-   "verticals": [
-    "crypto"
-   ],
-   "online": true,
-   "image": ""
-  },
   {
    "title": "SAIN Amsterdam Discussion Group - Has AI broken cryptography?",
    "start": "2026-12-11T16:30+00:00",
@@ -170,21 +125,6 @@
    "image": "https://images.lumacdn.com/uploads/2j/f2e73137-34bc-4460-bf7b-898b054212c0.jpg"
   },
   {
-   "title": "Park Lane Speed Dating & Casino Mixer (ages 26-36 & 37-52)",
-   "start": "2027-01-16T19:30+00:00",
-   "end": "",
-   "city": "London",
-   "venue": "",
-   "url": "https://www.meetup.com/london-social-society/events/317701982/",
-   "source": "Meetup",
-   "organiser": "London Social Society",
-   "verticals": [
-    "gaming"
-   ],
-   "online": false,
-   "image": ""
-  },
-  {
    "title": "All In: Speed Dating at the Park Lane Casino",
    "start": "2027-01-16T19:30+00:00",
    "end": "",
@@ -198,6 +138,21 @@
    ],
    "online": false,
    "image": ""
+  },
+  {
+   "title": "🥐 Antidote Open Day: Deluxe Breakfast Edition",
+   "start": "2027-01-20T10:00+00:00",
+   "end": "2027-01-20T11:00+00:00",
+   "city": "London",
+   "venue": "Antidote",
+   "url": "https://lu.ma/antidote-nqgw",
+   "source": "Luma",
+   "organiser": "Antidote Events",
+   "verticals": [
+    "crypto"
+   ],
+   "online": false,
+   "image": "https://images.lumacdn.com/event-covers/v9/068b2d45-8598-4f87-9e84-3672cc374981.png"
   },
   {
    "title": "Antidote Presents: News Night",
@@ -377,7 +332,7 @@
     "crypto"
    ],
    "online": false,
-   "image": "https://images.lumacdn.com/gallery-images/image-gen/invites/campsite-2026-11-09-invite-13.png"
+   "image": "https://images.lumacdn.com/uploads/lf/0da54a85-39e4-41de-bcbb-0d7560375550.png"
   },
   {
    "title": "Crypto Drinks - Amsterdam",
