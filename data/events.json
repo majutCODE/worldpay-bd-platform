@@ -1,22 +1,7 @@
 {
- "fetched_at": "2026-12-09T21:27+00:00",
+ "fetched_at": "2026-12-10T05:07+00:00",
  "failures": [],
  "events": [
-  {
-   "title": "Build Your First Onchain App: Prompts + Building with Arc Studio",
-   "start": "2026-12-09T18:30+00:00",
-   "end": "2026-12-09T21:30+00:00",
-   "city": "London",
-   "venue": "Encode Hub",
-   "url": "https://lu.ma/encode-lqt2",
-   "source": "Luma",
-   "organiser": "Encode Club",
-   "verticals": [
-    "crypto"
-   ],
-   "online": false,
-   "image": "https://images.lumacdn.com/uploads/9d/45b4e33e-93e2-4a6a-971d-5210b721ffae.png"
-  },
   {
    "title": "Digital Money & Markets Forum",
    "start": "2026-12-10T12:00+00:00",
