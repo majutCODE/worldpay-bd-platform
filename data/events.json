@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-10T23:15+00:00",
+ "fetched_at": "2026-12-11T07:12+00:00",
  "failures": [],
  "events": [
   {
@@ -125,6 +125,21 @@
    "image": "https://images.lumacdn.com/uploads/2j/f2e73137-34bc-4460-bf7b-898b054212c0.jpg"
   },
   {
+   "title": "Investor Dinner Amsterdam, with Cyber Capital",
+   "start": "2027-01-15T18:00+00:00",
+   "end": "2027-01-15T21:00+00:00",
+   "city": "Amsterdam",
+   "venue": "",
+   "url": "https://lu.ma/crypto-drtg",
+   "source": "Luma",
+   "organiser": "CryptoCanal",
+   "verticals": [
+    "crypto"
+   ],
+   "online": false,
+   "image": "https://images.lumacdn.com/uploads/r7/ff236317-abdf-4e68-a7b8-b54272eb8f47.png"
+  },
+  {
    "title": "All In: Speed Dating at the Park Lane Casino",
    "start": "2027-01-16T19:30+00:00",
    "end": "",
@@ -200,7 +215,7 @@
    "image": "https://images.lumacdn.com/uploads/o4/30a459d3-91e1-429f-b4c9-bbeced5cc8b0.webp"
   },
   {
-   "title": "Smart Strategies Digital Assets London - Alleviate Your Fear of Earning Yield Onchain",
+   "title": "Smart Strategies Digital Assets Forum - Onchain Yield Without the Stress: Sushi, Cocktails & Views",
    "start": "2027-02-01T18:00+00:00",
    "end": "2027-02-01T20:30+00:00",
    "city": "London",
@@ -212,7 +227,7 @@
     "crypto"
    ],
    "online": false,
-   "image": "https://images.lumacdn.com/gallery-images/q7/df06078f-53c0-4ad1-a151-15dc8f3e8804.png"
+   "image": "https://images.lumacdn.com/uploads/h2/232b3eb6-6c29-4b34-be86-ab8b6a8176e0.png"
   },
   {
    "title": "Blockstories Leadership Dinner: London 🇬🇧",
@@ -425,11 +440,11 @@
    "image": "https://images.lumacdn.com/api-uploads/zg/6e5e9f96-4e68-42a6-914d-d02ff22f2717.png"
   },
   {
-   "title": "iGB LiVE 2027",
-   "start": "2027-07-07T00:00+00:00",
-   "end": "2027-07-08T00:00+00:00",
-   "city": "London",
-   "venue": "ExCel London",
+   "title": "iGB L!VE 2027",
+   "start": "2027-07-14T00:00+00:00",
+   "end": "2027-07-15T00:00+00:00",
+   "city": "Amsterdam",
+   "venue": "RAI Amsterdam",
    "url": "https://affpapa.com/events/igb-live/",
    "source": "AffPapa",
    "organiser": "",
