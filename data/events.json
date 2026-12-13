@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T22:32+00:00",
+ "fetched_at": "2026-12-13T22:00+00:00",
  "failures": [],
  "events": [
   {
@@ -228,6 +228,21 @@
    ],
    "online": false,
    "image": "https://images.lumacdn.com/uploads/wa/1d4c69e9-6a22-4f90-b3d5-7e8e0365deec.png"
+  },
+  {
+   "title": "BCNL Stablecoin Summit - 2nd edition",
+   "start": "2027-02-04T12:00+00:00",
+   "end": "2027-02-04T17:00+00:00",
+   "city": "Amsterdam",
+   "venue": "",
+   "url": "https://lu.ma/l97zs6p0",
+   "source": "Luma",
+   "organiser": "BCNL Foundation",
+   "verticals": [
+    "crypto"
+   ],
+   "online": false,
+   "image": "https://images.lumacdn.com/uploads/wf/ac9e6690-0876-4bd6-b2ea-19b4767bd182.png"
   },
   {
    "title": "Roundtable (Members Only): The New Rulebook for Crypto-Assets: GRC Strategies for MiCA and DORA",
