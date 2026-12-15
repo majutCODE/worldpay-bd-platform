@@ -1,53 +1,7 @@
 {
- "fetched_at": "2026-12-13T22:00+00:00",
+ "fetched_at": "2026-12-15T02:21+00:00",
  "failures": [],
  "events": [
-  {
-   "title": "The Future of Giving: From Donations to Real-World Impact",
-   "start": "2026-12-14T18:00+00:00",
-   "end": "2026-12-14T21:00+00:00",
-   "city": "London",
-   "venue": "",
-   "url": "https://lu.ma/93tu663n",
-   "source": "Luma",
-   "organiser": "CryptoMondays London",
-   "verticals": [
-    "crypto"
-   ],
-   "online": false,
-   "image": "https://images.lumacdn.com/uploads/4n/7aa18d5f-b403-42d0-a846-695e9865983f.png"
-  },
-  {
-   "title": "CryptoMondays London",
-   "start": "2026-12-14T18:00+00:00",
-   "end": "",
-   "city": "London",
-   "venue": "",
-   "url": "https://www.meetup.com/cryptomondayslondon/events/317408681/",
-   "source": "Meetup",
-   "organiser": "CryptoMondays London",
-   "verticals": [
-    "crypto"
-   ],
-   "online": false,
-   "image": ""
-  },
-  {
-   "title": "The Jumpers Pub Quiz",
-   "start": "2026-12-14T19:00+00:00",
-   "end": "2026-12-14T21:00+00:00",
-   "city": "London",
-   "venue": "The Harlequin",
-   "url": "https://lu.ma/o12zbni7",
-   "source": "Luma",
-   "organiser": "The Harlequin* Pub Quiz",
-   "verticals": [
-    "gaming",
-    "lottery"
-   ],
-   "online": false,
-   "image": "https://images.lumacdn.com/uploads/ak/d5ff025a-674b-453e-9d17-3bb0a099925b.jpg"
-  },
   {
    "title": "Crypto curious regular meetup - Amsterdam",
    "start": "2026-12-18T18:30+00:00",
@@ -95,7 +49,7 @@
    "image": "https://images.lumacdn.com/uploads/2j/f2e73137-34bc-4460-bf7b-898b054212c0.jpg"
   },
   {
-   "title": "Investor Dinner Amsterdam, with Cyber Capital",
+   "title": "Investor Dinner with Cyber Capital",
    "start": "2027-01-15T18:00+00:00",
    "end": "2027-01-15T21:00+00:00",
    "city": "Amsterdam",
@@ -230,6 +184,21 @@
    "image": "https://images.lumacdn.com/uploads/wa/1d4c69e9-6a22-4f90-b3d5-7e8e0365deec.png"
   },
   {
+   "title": "Agentic Drinks - Amsterdam",
+   "start": "2027-02-03T17:30+00:00",
+   "end": "2027-02-03T20:30+00:00",
+   "city": "Amsterdam",
+   "venue": "",
+   "url": "https://lu.ma/jvahxwfv",
+   "source": "Luma",
+   "organiser": "CryptoCanal",
+   "verticals": [
+    "crypto"
+   ],
+   "online": false,
+   "image": "https://images.lumacdn.com/uploads/pe/ddd39409-70da-4146-b65f-bd20186d14b4.png"
+  },
+  {
    "title": "BCNL Stablecoin Summit - 2nd edition",
    "start": "2027-02-04T12:00+00:00",
    "end": "2027-02-04T17:00+00:00",
@@ -246,8 +215,8 @@
   },
   {
    "title": "Roundtable (Members Only): The New Rulebook for Crypto-Assets: GRC Strategies for MiCA and DORA",
-   "start": "2027-02-04T15:00+00:00",
-   "end": "2027-02-04T17:00+00:00",
+   "start": "2027-02-04T14:00+00:00",
+   "end": "2027-02-04T16:00+00:00",
    "city": "Amsterdam",
    "venue": "Berghauser Pont BV",
    "url": "https://lu.ma/Roundtable-Anove",
