@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-15T02:21+00:00",
+ "fetched_at": "2026-12-16T02:29+00:00",
  "failures": [],
  "events": [
   {
@@ -137,6 +137,21 @@
    ],
    "online": false,
    "image": "https://images.lumacdn.com/uploads/o4/30a459d3-91e1-429f-b4c9-bbeced5cc8b0.webp"
+  },
+  {
+   "title": "London Crypto Mixer by Fabric ventures, Ebury and R[3]sidency x construct",
+   "start": "2027-01-28T17:00+00:00",
+   "end": "2027-01-28T19:00+00:00",
+   "city": "London",
+   "venue": "91 Wimpole St",
+   "url": "https://lu.ma/fabric-5o98",
+   "source": "Luma",
+   "organiser": "Fabric Ventures Events Calendar",
+   "verticals": [
+    "crypto"
+   ],
+   "online": false,
+   "image": "https://images.lumacdn.com/uploads/sr/419c3bd7-7c72-4647-882e-4266d22246c5.png"
   },
   {
    "title": "Smart Strategies Digital Assets Forum - Onchain Yield Without the Stress: Sushi, Cocktails & Views",
