@@ -1,22 +1,7 @@
 {
- "fetched_at": "2026-12-20T12:42+00:00",
+ "fetched_at": "2026-12-20T18:40+00:00",
  "failures": [],
  "events": [
-  {
-   "title": "Xmas Drinks in Amsterdam by Utila & Visa",
-   "start": "2026-12-21T17:00+00:00",
-   "end": "2026-12-21T20:00+00:00",
-   "city": "Amsterdam",
-   "venue": "",
-   "url": "https://lu.ma/utila-visa-drinks",
-   "source": "Luma",
-   "organiser": "Utila",
-   "verticals": [
-    "crypto"
-   ],
-   "online": false,
-   "image": "https://images.lumacdn.com/uploads/ym/68e9b954-17f1-4364-989f-09cb6b98e690.png"
-  },
   {
    "title": "The Nativity Pub Quiz",
    "start": "2026-12-21T19:00+00:00",
@@ -121,7 +106,7 @@
     "crypto"
    ],
    "online": false,
-   "image": "https://images.lumacdn.com/uploads/3o/a0f3d083-ded9-49f9-8059-df8218ea9f5d.png"
+   "image": "https://images.lumacdn.com/uploads/hx/b8d80af8-852d-4f4a-9ff3-809b3268f878.jpg"
   },
   {
    "title": "BitDevs - Socratic Seminar #56",
@@ -271,7 +256,7 @@
     "crypto"
    ],
    "online": false,
-   "image": "https://images.lumacdn.com/uploads/3o/a0f3d083-ded9-49f9-8059-df8218ea9f5d.png"
+   "image": "https://images.lumacdn.com/uploads/io/4ca8bd92-c268-43bb-b0d2-b1dbf17eebe7.jpg"
   },
   {
    "title": "London Blockchain: Institutional Investment Summit",
@@ -331,7 +316,7 @@
     "crypto"
    ],
    "online": false,
-   "image": "https://images.lumacdn.com/uploads/3o/a0f3d083-ded9-49f9-8059-df8218ea9f5d.png"
+   "image": "https://images.lumacdn.com/uploads/bn/f93d2ea1-dd7e-4545-bc56-05d7bc1cf790.jpg"
   },
   {
    "title": "Paying Onchain Takes More Than a Stablecoin. Who Runs the Rails Behind It?",
