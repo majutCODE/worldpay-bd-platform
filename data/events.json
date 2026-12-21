@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T18:40+00:00",
+ "fetched_at": "2026-12-21T15:53+00:00",
  "failures": [],
  "events": [
   {
@@ -34,21 +34,6 @@
    "image": "https://images.lumacdn.com/uploads/r7/ff236317-abdf-4e68-a7b8-b54272eb8f47.png"
   },
   {
-   "title": "Park Lane Speed Dating & Casino Mixer (ages 26-36 & 37-52)",
-   "start": "2027-01-16T19:30+00:00",
-   "end": "",
-   "city": "London",
-   "venue": "",
-   "url": "https://www.meetup.com/london-social-society/events/317701982/",
-   "source": "Meetup",
-   "organiser": "London Social Society",
-   "verticals": [
-    "gaming"
-   ],
-   "online": false,
-   "image": ""
-  },
-  {
    "title": "All In: Speed Dating at the Park Lane Casino",
    "start": "2027-01-16T19:30+00:00",
    "end": "",
@@ -57,6 +42,21 @@
    "url": "https://www.meetup.com/london-singles-group-30s-and-40s/events/317713056/",
    "source": "Meetup",
    "organiser": "London Singles 30s & 40s",
+   "verticals": [
+    "gaming"
+   ],
+   "online": false,
+   "image": ""
+  },
+  {
+   "title": "Park Lane Speed Dating & Casino Mixer (ages 26-36 & 37-52)",
+   "start": "2027-01-16T19:30+00:00",
+   "end": "",
+   "city": "London",
+   "venue": "",
+   "url": "https://www.meetup.com/london-social-society/events/317701982/",
+   "source": "Meetup",
+   "organiser": "London Social Society",
    "verticals": [
     "gaming"
    ],
@@ -77,6 +77,21 @@
    ],
    "online": false,
    "image": "https://images.lumacdn.com/event-covers/v9/068b2d45-8598-4f87-9e84-3672cc374981.png"
+  },
+  {
+   "title": "Blockchain Privacy for Institutions",
+   "start": "2027-01-20T16:00+00:00",
+   "end": "",
+   "city": "Amsterdam",
+   "venue": "",
+   "url": "https://www.meetup.com/lfdt-netherlands/events/317704588/",
+   "source": "Meetup",
+   "organiser": "LFDT Netherlands",
+   "verticals": [
+    "crypto"
+   ],
+   "online": true,
+   "image": ""
   },
   {
    "title": "Antidote Presents: News Night",
