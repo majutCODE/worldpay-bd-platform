@@ -1,14 +1,14 @@
 {
- "fetched_at": "2026-12-21T15:53+00:00",
+ "fetched_at": "2026-12-21T22:09+00:00",
  "failures": [],
  "events": [
   {
-   "title": "The Nativity Pub Quiz",
-   "start": "2026-12-21T19:00+00:00",
-   "end": "2026-12-21T21:00+00:00",
+   "title": "New Year New Me Pub Quiz",
+   "start": "2027-01-11T19:00+00:00",
+   "end": "2027-01-11T21:00+00:00",
    "city": "London",
    "venue": "The Harlequin",
-   "url": "https://lu.ma/zvi12pf7",
+   "url": "https://lu.ma/iavcz7rm",
    "source": "Luma",
    "organiser": "The Harlequin* Pub Quiz",
    "verticals": [
@@ -16,7 +16,7 @@
     "lottery"
    ],
    "online": false,
-   "image": "https://images.lumacdn.com/uploads/2j/f2e73137-34bc-4460-bf7b-898b054212c0.jpg"
+   "image": "https://images.lumacdn.com/uploads/rg/77f02b34-708b-4948-aea9-fa55b456a5ea.jpg"
   },
   {
    "title": "Investor Dinner with Cyber Capital",
@@ -62,6 +62,22 @@
    ],
    "online": false,
    "image": ""
+  },
+  {
+   "title": "The Lucky Saint Pub Quiz",
+   "start": "2027-01-18T19:00+00:00",
+   "end": "2027-01-18T21:00+00:00",
+   "city": "London",
+   "venue": "The Harlequin",
+   "url": "https://lu.ma/hbkzfmj9",
+   "source": "Luma",
+   "organiser": "The Harlequin* Pub Quiz",
+   "verticals": [
+    "gaming",
+    "lottery"
+   ],
+   "online": false,
+   "image": "https://images.lumacdn.com/uploads/yj/be5ae027-2414-4097-9ecb-d7fa8b447427.jpg"
   },
   {
    "title": "🥐 Antidote Open Day: Deluxe Breakfast Edition",
@@ -137,6 +153,22 @@
    ],
    "online": false,
    "image": "https://images.lumacdn.com/uploads/o4/30a459d3-91e1-429f-b4c9-bbeced5cc8b0.webp"
+  },
+  {
+   "title": "The Traitors Pub Quiz",
+   "start": "2027-01-27T19:00+00:00",
+   "end": "2027-01-27T21:00+00:00",
+   "city": "London",
+   "venue": "The Harlequin",
+   "url": "https://lu.ma/i3vk00ce",
+   "source": "Luma",
+   "organiser": "The Harlequin* Pub Quiz",
+   "verticals": [
+    "gaming",
+    "lottery"
+   ],
+   "online": false,
+   "image": "https://images.lumacdn.com/uploads/dp/8349a6dd-dc9a-4d48-848b-0f225f25d784.jpg"
   },
   {
    "title": "London Crypto Mixer by Fabric ventures, Ebury and R[3]sidency x construct",
