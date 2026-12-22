@@ -219,6 +219,10 @@
 "date": "2026-08-26",
 "estimated": true
 },
+"CASP|259400ES9KZ2TPBKUX43": {
+"date": "2026-12-22",
+"estimated": false
+},
 "CASP|259400HM2TR4U3LF5D43": {
 "date": "2026-03-13",
 "estimated": true
@@ -363,6 +367,10 @@
 "date": "2025-11-21",
 "estimated": true
 },
+"CASP|5299000AFYN2KIDKYP77": {
+"date": "2026-12-22",
+"estimated": false
+},
 "CASP|5299000CFIYPHBDCD952": {
 "date": "2026-08-20",
 "estimated": true
@@ -382,6 +390,10 @@
 "CASP|52990017DZKEH3Q6PV63": {
 "date": "2026-07-21",
 "estimated": true
+},
+"CASP|5299001ADI8FLGT0GU28": {
+"date": "2026-12-22",
+"estimated": false
 },
 "CASP|5299001O5S0MLDXH7A21": {
 "date": "2026-09-02",
@@ -535,6 +547,10 @@
 "date": "2025-12-16",
 "estimated": true
 },
+"CASP|529900AYWQ6YJFL4WK91": {
+"date": "2026-12-22",
+"estimated": false
+},
 "CASP|529900B4G0EGK7Z9KT45": {
 "date": "2025-11-27",
 "estimated": true
@@ -662,6 +678,10 @@
 "CASP|529900K1110GFV3VUM61": {
 "date": "2026-09-16",
 "estimated": true
+},
+"CASP|529900K171H9MPC51120": {
+"date": "2026-12-22",
+"estimated": false
 },
 "CASP|529900K4NCP94LQNCG60": {
 "date": "2026-08-13",
@@ -815,6 +835,10 @@
 "date": "2026-12-10",
 "estimated": false
 },
+"CASP|529900TPGTVU8EHK2750": {
+"date": "2026-12-22",
+"estimated": false
+},
 "CASP|529900TW43QJ0F6TWD45": {
 "date": "2026-11-27",
 "estimated": false
@@ -867,6 +891,10 @@
 "date": "2026-08-18",
 "estimated": true
 },
+"CASP|529900Y1AW7UA055TW89": {
+"date": "2026-12-22",
+"estimated": false
+},
 "CASP|529900YERL5TV5YJCR45": {
 "date": "2026-07-14",
 "estimated": true
@@ -882,6 +910,10 @@
 "CASP|529900Z9LN7U0GBF2S53": {
 "date": "2026-08-20",
 "estimated": true
+},
+"CASP|529900ZCSB2NXEMMW107": {
+"date": "2026-12-22",
+"estimated": false
 },
 "CASP|529900ZMDTSQYEYCKL45": {
 "date": "2025-12-12",
@@ -1010,6 +1042,10 @@
 "CASP|648800CZ0UN5M4WVZ402": {
 "date": "2026-10-02",
 "estimated": true
+},
+"CASP|648800JPPMVG3GEZTM74": {
+"date": "2026-12-22",
+"estimated": false
 },
 "CASP|64880741U1SN9TUWJ897": {
 "date": "2026-09-01",
@@ -1347,6 +1383,10 @@
 "date": "2025-10-23",
 "estimated": true
 },
+"CASP|9695003SJ7Z9C9HIGV14": {
+"date": "2026-12-22",
+"estimated": false
+},
 "CASP|9695005CVRZDK63ZST85": {
 "date": "2026-06-30",
 "estimated": true
@@ -1378,6 +1418,10 @@
 "CASP|969500E5GFHK2RKF8251": {
 "date": "2026-05-07",
 "estimated": true
+},
+"CASP|969500EYUH381IUM2589": {
+"date": "2026-12-22",
+"estimated": false
 },
 "CASP|969500FUWSKQEO5J7H72": {
 "date": "2026-06-12",
@@ -1843,6 +1887,10 @@
 "date": "2025-09-18",
 "estimated": true
 },
+"Non-compliant|212europelimitedltd212europelimited212europelimitedukltd": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|3vk1o5": {
 "date": "2026-06-25",
 "estimated": true
@@ -1879,21 +1927,109 @@
 "date": "2026-11-11",
 "estimated": false
 },
+"Non-compliant|aayokx": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|acapitalbbagenciaclone": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|accuindexeucom": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|adan82": {
 "date": "2026-02-02",
 "estimated": true
+},
+"Non-compliant|adrofx": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|advenzalimitedmercantixmercinvestmentsptyltd": {
+"date": "2026-12-22",
+"estimated": false
 },
 "Non-compliant|aes332": {
 "date": "2026-03-25",
 "estimated": true
 },
+"Non-compliant|agfassetmanagement": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|aichaintrader": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|aiminingex": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|akq": {
 "date": "2025-03-20",
 "estimated": true
 },
+"Non-compliant|algoguard": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|algosoneappalgosonewhitemintfinancialcompanysro": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|alphacapital": {
 "date": "2025-11-25",
 "estimated": true
+},
+"Non-compliant|alphaearn": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|alphaiberia": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|alphatradepro": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|altexmomentumclone": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|alturaalgoclone": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|aluretrading": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|amibit": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|anfitradeanafitrade": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|apexinvestmentimentosltd": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|apollocsecloneapollocsegloballtdcloneapollocseclone": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|appaimistralaigasflexaigasflexai10": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|appjaminingjaminingiojamining": {
+"date": "2026-12-22",
+"estimated": false
 },
 "Non-compliant|arbismartuab": {
 "date": "2025-05-05",
@@ -1911,25 +2047,77 @@
 "date": "2026-03-25",
 "estimated": true
 },
+"Non-compliant|aseviaventureclone": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|assetmanagementonelimitedclone": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|assetsglobaltrades": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|aswd78": {
 "date": "2026-10-16",
+"estimated": false
+},
+"Non-compliant|atexcoinltd": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|atomicprotocolsystemsoüatomicwallet": {
+"date": "2026-12-22",
 "estimated": false
 },
 "Non-compliant|atomicwallet": {
 "date": "2025-07-17",
 "estimated": true
 },
+"Non-compliant|aureontrade": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|auroratradesp": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|aurumfinanzas": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|aurumfoundation": {
 "date": "2026-09-07",
 "estimated": true
+},
+"Non-compliant|authpipsfx": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|avatradex": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|aventusconsultancyltd": {
+"date": "2026-12-22",
+"estimated": false
 },
 "Non-compliant|awe818": {
 "date": "2025-09-18",
 "estimated": true
 },
+"Non-compliant|aydopro": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|aziovale": {
 "date": "2026-05-18",
 "estimated": true
+},
+"Non-compliant|balanzfx": {
+"date": "2026-12-22",
+"estimated": false
 },
 "Non-compliant|bankbit": {
 "date": "2026-09-07",
@@ -1943,9 +2131,65 @@
 "date": "2025-05-22",
 "estimated": true
 },
+"Non-compliant|beryonexappberypt": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|bestrader": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|bestwalleteoo": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|bestwallettokenappbestwalleteoodbestwalletmobile": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|betterassetcapital": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|bgtmax": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|bhp536": {
 "date": "2025-07-31",
 "estimated": true
+},
+"Non-compliant|biconomyfxmarketexchange": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|bitaxis": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|bitcoineer": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|bitcoininformestablecorexis": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|bitcointrader": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|bitcointraderespaña": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|bitdex5": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|bitexpat": {
+"date": "2026-12-22",
+"estimated": false
 },
 "Non-compliant|bitgptapp": {
 "date": "2026-05-18",
@@ -1955,6 +2199,22 @@
 "date": "2026-09-07",
 "estimated": true
 },
+"Non-compliant|bitlyco": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|bitnest": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|bitsasasbitsa": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|bitstackventures": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|bitstoreeuropeuab": {
 "date": "2026-11-11",
 "estimated": false
@@ -1963,25 +2223,97 @@
 "date": "2026-11-11",
 "estimated": false
 },
+"Non-compliant|blitzfinance": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|blockbyteq": {
 "date": "2025-05-05",
 "estimated": true
 },
+"Non-compliant|blockdigitaluab": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|blockfinanxechain": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|blocknetfinanceuab": {
 "date": "2026-11-11",
+"estimated": false
+},
+"Non-compliant|blockwaveexchange": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|bmebex": {
+"date": "2026-12-22",
 "estimated": false
 },
 "Non-compliant|bng373": {
 "date": "2026-02-02",
 "estimated": true
 },
+"Non-compliant|boostcapitalacademy": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|botopiafinanceltd": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|bpcfs": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|bravionexbravionexappbravionexapp": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|brcc": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|brelliozoia": {
 "date": "2026-10-30",
+"estimated": false
+},
+"Non-compliant|brightvest": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|brimaxedge": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|btcincome": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|btradings": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|bubbledotfx": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|bugloconcapitalmanagementclonebugloconcapitalmanagementltdclone": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|bulltradeclub": {
+"date": "2026-12-22",
 "estimated": false
 },
 "Non-compliant|bvoxed": {
 "date": "2025-05-22",
 "estimated": true
+},
+"Non-compliant|bydsharesandstockscorp": {
+"date": "2026-12-22",
+"estimated": false
 },
 "Non-compliant|c7viz": {
 "date": "2025-09-18",
@@ -1991,8 +2323,64 @@
 "date": "2025-04-03",
 "estimated": true
 },
+"Non-compliant|cadretraders": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|cambioglobalalgotronai": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|capitalfm": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|capitalfundslimitedcapitalfundsltdinvestmentcompany": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|capitaliko": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|capitalmarketcorp": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|capitalplacelimited": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|capitalprobasecom": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|capitaltower": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|capitalxtrades": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|capiturex": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|cardinemodevo": {
 "date": "2026-10-30",
+"estimated": false
+},
+"Non-compliant|cashflowfxconnect": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|castletnt": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|cbitcoin": {
+"date": "2026-12-22",
 "estimated": false
 },
 "Non-compliant|cdx818": {
@@ -2011,6 +2399,10 @@
 "date": "2025-07-17",
 "estimated": true
 },
+"Non-compliant|cfi": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|cfsd123": {
 "date": "2025-10-27",
 "estimated": true
@@ -2019,36 +2411,172 @@
 "date": "2025-06-05",
 "estimated": true
 },
+"Non-compliant|chainblockssoltcorpltd": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|chainexelonfin": {
 "date": "2026-10-30",
+"estimated": false
+},
+"Non-compliant|chainflux300": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|chainstackinvest": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|charmfinance": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|citextrading": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|citymendcitymendmanagementlimited": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|clarofinlore": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|clearskycapital": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|clearskycapitalclone": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|clusivefinance": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|cmcgroupmarkets": {
+"date": "2026-12-22",
 "estimated": false
 },
 "Non-compliant|coailrayuab": {
 "date": "2026-11-11",
 "estimated": false
 },
+"Non-compliant|codexprimeorg": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|cofreroganancoz": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|coinareaioltd": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|coinbankexchange": {
 "date": "2025-03-06",
 "estimated": true
+},
+"Non-compliant|coindexltd": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|coinfactorycurrencyplatformltdcoinfactorycurrencyplatform": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|coinftxnexamarkets": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|coinftxnexcoinxt": {
+"date": "2026-12-22",
+"estimated": false
 },
 "Non-compliant|coingridrtop": {
 "date": "2025-06-26",
 "estimated": true
 },
+"Non-compliant|coinstantsmirnovsmirnovsl": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|coinstockhubltd": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|coinvora93": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|coronafondenza": {
 "date": "2026-07-31",
 "estimated": true
+},
+"Non-compliant|crescendocapital": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|cresttagcapital": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|criptohugo": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|cryptgatemarketltdtrustedmarket": {
+"date": "2026-12-22",
+"estimated": false
 },
 "Non-compliant|cryptoin24": {
 "date": "2025-11-25",
 "estimated": true
 },
+"Non-compliant|cryptosstationestaciondecrypto": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|cryptovictor": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|cryptoweltrade": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|crystalfinanceslimited": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|cvetpayuab": {
 "date": "2026-11-11",
 "estimated": false
 },
+"Non-compliant|cvprimeprociv": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|dashaxid400": {
 "date": "2026-10-30",
+"estimated": false
+},
+"Non-compliant|daxloriz": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|dekagroupcom": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|deltacapital": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|deravest": {
+"date": "2026-12-22",
 "estimated": false
 },
 "Non-compliant|derokauab": {
@@ -2071,9 +2599,25 @@
 "date": "2026-02-02",
 "estimated": true
 },
+"Non-compliant|diamondcapital": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|directaes": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|divineglobalfx": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|dobibo": {
 "date": "2025-10-10",
 "estimated": true
+},
+"Non-compliant|dogetraders": {
+"date": "2026-12-22",
+"estimated": false
 },
 "Non-compliant|drst78": {
 "date": "2025-07-31",
@@ -2095,9 +2639,21 @@
 "date": "2025-07-11",
 "estimated": true
 },
+"Non-compliant|dsxs": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|dtsocializeholdingplc": {
 "date": "2025-03-27",
 "estimated": true
+},
+"Non-compliant|dtxexchange": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|duttapp": {
+"date": "2026-12-22",
+"estimated": false
 },
 "Non-compliant|dxago": {
 "date": "2026-09-07",
@@ -2111,6 +2667,18 @@
 "date": "2025-10-27",
 "estimated": true
 },
+"Non-compliant|dynastytrade": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|eamasterfunded": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|easyalgo": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|egalitebond": {
 "date": "2025-05-05",
 "estimated": true
@@ -2119,9 +2687,37 @@
 "date": "2025-05-05",
 "estimated": true
 },
+"Non-compliant|ejltdproappbondspanappxevatronproappadasongloballimitedgouphaseappairflowapp": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|eldroslutharis": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|elegantopex": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|elitetechai": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|eltororico": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|entratezza": {
 "date": "2026-04-07",
 "estimated": true
+},
+"Non-compliant|entrepreneurpricesmarket": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|epicfxtrade": {
+"date": "2026-12-22",
+"estimated": false
 },
 "Non-compliant|epicmaxaltneo": {
 "date": "2026-05-18",
@@ -2143,6 +2739,14 @@
 "date": "2026-04-07",
 "estimated": true
 },
+"Non-compliant|establecorexis": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|establecorexisedgeamisto": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|etww78": {
 "date": "2026-05-04",
 "estimated": true
@@ -2151,8 +2755,28 @@
 "date": "2026-11-11",
 "estimated": false
 },
+"Non-compliant|eurocapitaleafclone": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|eurocorporateassetmanagement": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|europeexchangeuab": {
 "date": "2026-11-11",
+"estimated": false
+},
+"Non-compliant|evertrustgain": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|eviaproappeviapro": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|evocapitalevoluxcapital": {
+"date": "2026-12-22",
 "estimated": false
 },
 "Non-compliant|ewds66": {
@@ -2167,6 +2791,18 @@
 "date": "2026-06-25",
 "estimated": true
 },
+"Non-compliant|exactocreditantexactocreditant": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|excessivetrade": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|exchsec": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|ezwq66": {
 "date": "2026-10-16",
 "estimated": false
@@ -2174,6 +2810,18 @@
 "Non-compliant|fameexn": {
 "date": "2025-03-20",
 "estimated": true
+},
+"Non-compliant|fasatgh": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|fernrise": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|ffsltdlimitedfxfinancialfxfinancial": {
+"date": "2026-12-22",
+"estimated": false
 },
 "Non-compliant|fgd326": {
 "date": "2026-03-25",
@@ -2191,6 +2839,38 @@
 "date": "2026-06-25",
 "estimated": true
 },
+"Non-compliant|fiatbitfinancialtechnologycolimited": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|fimatron": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|finacix": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|financechainglob": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|finovexpro": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|fintradix": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|fintxpertfiduciaryinternationalltd": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|firstraders": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|flandenzo": {
 "date": "2026-07-31",
 "estimated": true
@@ -2199,21 +2879,105 @@
 "date": "2026-12-10",
 "estimated": false
 },
+"Non-compliant|floscapital": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|fmycoin": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|foreveryouprofit": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|fortarox": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|fortevalbit": {
 "date": "2026-05-18",
 "estimated": true
+},
+"Non-compliant|fortumholdingsltd": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|fortunexglobal": {
+"date": "2026-12-22",
+"estimated": false
 },
 "Non-compliant|fortunezza": {
 "date": "2026-04-07",
 "estimated": true
 },
+"Non-compliant|fpstocksmarketsfpltd": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|frame2uavapro": {
 "date": "2026-04-07",
 "estimated": true
 },
+"Non-compliant|frontiermargins": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|ftokrenix": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|fx808": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|fxassurelimited": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|fxcalle": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|fxprimeholdings": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|fxtradaviforex": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|gainfxhub": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|gainwhealfunds": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|galaxydigitalsp": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|galidix": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|gatewayaffiliatemarketsgatewayaffiliatemarket": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|gdlp": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|gdy733": {
 "date": "2025-07-31",
 "estimated": true
+},
+"Non-compliant|generationtradefintechservicesltdgenerationtradegenerationtradecompany": {
+"date": "2026-12-22",
+"estimated": false
 },
 "Non-compliant|gff612": {
 "date": "2026-02-02",
@@ -2222,6 +2986,10 @@
 "Non-compliant|gfj123": {
 "date": "2025-12-09",
 "estimated": true
+},
+"Non-compliant|ghostgloballtd": {
+"date": "2026-12-22",
+"estimated": false
 },
 "Non-compliant|gigtaskr": {
 "date": "2025-06-26",
@@ -2239,25 +3007,121 @@
 "date": "2026-09-07",
 "estimated": true
 },
+"Non-compliant|globalfxtrade": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|globalmarketfx": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|globalmarketstrades": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|globalnexttrade": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|globalplusappclone": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|globalrift": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|globalstocksinfo": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|globaltradestationltd": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|gmcultraapp": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|gofintechnologyuab": {
 "date": "2026-11-11",
+"estimated": false
+},
+"Non-compliant|goldsworthfinance": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|gosuncm": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|grokrexchange": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|grootearningsgrootearningsltd": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|groupcapitalholdingslimitedclone": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|growellcapitalclonegrowellcapitalincclone": {
+"date": "2026-12-22",
 "estimated": false
 },
 "Non-compliant|grt325": {
 "date": "2025-09-18",
 "estimated": true
 },
+"Non-compliant|gvdcoins": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|hct685": {
 "date": "2025-06-13",
 "estimated": true
+},
+"Non-compliant|hellobit": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|heritagedigitalgrant": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|herthpro": {
+"date": "2026-12-22",
+"estimated": false
 },
 "Non-compliant|hgj258": {
 "date": "2026-02-02",
 "estimated": true
 },
+"Non-compliant|hiltontrade": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|hiroseglobaltrades": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|hjk172": {
 "date": "2026-05-04",
 "estimated": true
+},
+"Non-compliant|hohotrading": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|horizons28horizons28": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|hotfxcrypto": {
+"date": "2026-12-22",
+"estimated": false
 },
 "Non-compliant|hree25": {
 "date": "2026-10-16",
@@ -2267,8 +3131,108 @@
 "date": "2025-03-06",
 "estimated": true
 },
+"Non-compliant|hugobrokercanaltelegram": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|hycmcapitalmarkets": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|hycoinex": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|hyextechnology": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|iaxuss": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|iberoaurelis": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|idcxscryptogroupltd": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|ifm24": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|igeniusfx": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|igindexlimitedclone": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|illzytwimobe": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|imarketstradeimarketstradeukltdimarketstradeglobalimarketstradeeultd": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|imaxplintersos": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|immediateforcemob": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|immediateluminaryimmediateluminaryespañainstantluminaryimmediateconnect": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|immediatevision": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|incomemax": {
 "date": "2026-10-30",
+"estimated": false
+},
+"Non-compliant|incoproincoprolimited": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|infinitybitwavealserenitysynergy": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|infinityglobalwealth": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|infolastltdfinvestacademy": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|infurablock": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|inmediatonystex": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|inmocryptosl": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|instalmentfxminer": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|interactiveproltd": {
+"date": "2026-12-22",
 "estimated": false
 },
 "Non-compliant|interersosinteresosf": {
@@ -2279,13 +3243,61 @@
 "date": "2025-07-17",
 "estimated": true
 },
+"Non-compliant|intlbtc": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|intlbtcmhr": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|investaxlexchain": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|investing242": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|investingib": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|investminvestmgloballtd": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|invexocapital": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|iquantumflux": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|irafloxi": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|jesuscripto": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|jgcmgs": {
 "date": "2026-05-18",
 "estimated": true
 },
+"Non-compliant|jltwmltdjltwealthmanagement": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|jmy999": {
 "date": "2025-10-27",
 "estimated": true
+},
+"Non-compliant|jpfinanciallimited": {
+"date": "2026-12-22",
+"estimated": false
 },
 "Non-compliant|jzmor": {
 "date": "2025-10-10",
@@ -2299,6 +3311,18 @@
 "date": "2026-04-07",
 "estimated": true
 },
+"Non-compliant|kepleria": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|kmginvestmentmanagement": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|kogold": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|kortex": {
 "date": "2026-07-13",
 "estimated": true
@@ -2307,12 +3331,52 @@
 "date": "2026-06-25",
 "estimated": true
 },
+"Non-compliant|kulanient": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|l88159": {
 "date": "2025-12-09",
 "estimated": true
 },
+"Non-compliant|lagaretta": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|lenovextrader": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|leztruvintrading": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|libertyinvestedlimited": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|liqfinanceuab": {
 "date": "2026-11-11",
+"estimated": false
+},
+"Non-compliant|localcoinswap": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|logirium": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|longsharkscapitallongsharks": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|lotmentcapital": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|lotuswealthtrade": {
+"date": "2026-12-22",
 "estimated": false
 },
 "Non-compliant|lucrumiagroup": {
@@ -2327,49 +3391,301 @@
 "date": "2025-06-05",
 "estimated": true
 },
+"Non-compliant|luxurytradeltd": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|lwex": {
 "date": "2025-05-30",
 "estimated": true
+},
+"Non-compliant|lyreasf": {
+"date": "2026-12-22",
+"estimated": false
 },
 "Non-compliant|m1gqv": {
 "date": "2026-03-25",
 "estimated": true
 },
+"Non-compliant|magnatemarketsltdmagnatemarkets": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|magnumator": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|mareafortencia": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|marketaiexchange": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|marketmakersmanagementltdmarketmakers": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|markettradingltd": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|maturesorio": {
 "date": "2026-11-27",
+"estimated": false
+},
+"Non-compliant|mavqeris": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|maxiwealth": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|mbitrade": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|medpyapp": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|megacapitals": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|mellotrade": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|mervixbit": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|metastocktraders": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|metrochainfinancemetrochainfinance": {
+"date": "2026-12-22",
 "estimated": false
 },
 "Non-compliant|mexcglobal": {
 "date": "2025-09-25",
 "estimated": true
 },
+"Non-compliant|mgsexc": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|mju567": {
 "date": "2025-07-31",
 "estimated": true
 },
+"Non-compliant|mmkd": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|monexmarkets": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|monexmarketsclone": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|monovexmonovexltd": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|moonfare": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|mrxcapitalmrxcapitallimitedmrxcapitaltrading": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|mscex": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|multiassetfinancemultiaf": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|multiexchangeuab": {
 "date": "2026-11-11",
+"estimated": false
+},
+"Non-compliant|myetherwalletmew": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|myinvestorltd": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|nakamapartners": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|nero": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|nervalox72pro": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|netwealth": {
+"date": "2026-12-22",
 "estimated": false
 },
 "Non-compliant|networkcapitalltd": {
 "date": "2025-10-10",
 "estimated": true
 },
+"Non-compliant|newworldrealm": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|nexaliaainexaliaai": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|nexcoinxcoinftx": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|nexipesso": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|nexirontrader21flex": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|nextrizeinvest": {
 "date": "2026-09-16",
 "estimated": true
+},
+"Non-compliant|nexus500": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|nexustrade": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|nfsmks": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|nicessencecapitalventures": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|nifrol": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|nitroprime": {
+"date": "2026-12-22",
+"estimated": false
 },
 "Non-compliant|niufo": {
 "date": "2025-11-25",
 "estimated": true
 },
+"Non-compliant|novacollfdn": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|novariscapital": {
 "date": "2026-12-10",
+"estimated": false
+},
+"Non-compliant|novatrade": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|novatradecoreclone": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|oasisbf": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|oasistrading": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|octofintradeclone": {
+"date": "2026-12-22",
 "estimated": false
 },
 "Non-compliant|ofuyc": {
 "date": "2025-10-20",
 "estimated": true
+},
+"Non-compliant|olympuscapitalcloneolympuscapitallimitedclone": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|ominecoinlimited": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|ominfx": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|onecitytrading": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|onemillionteam": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|onencorebcginvestmentslimited": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|oneroyalfx": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|onlinemarketexchange": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|opentradingplatform": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|optimalfxmarket": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|optimalpathgroups": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|optimumcryptoexperts": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|optionflowstrade": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|optionforextraders": {
+"date": "2026-12-22",
+"estimated": false
 },
 "Non-compliant|orangestreamuab": {
 "date": "2026-11-11",
@@ -2379,9 +3695,21 @@
 "date": "2025-10-20",
 "estimated": true
 },
+"Non-compliant|orveztil": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|oxelvian": {
 "date": "2026-04-07",
 "estimated": true
+},
+"Non-compliant|pairsexchange": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|passinvestmentmanagers": {
+"date": "2026-12-22",
+"estimated": false
 },
 "Non-compliant|patrimera": {
 "date": "2026-05-18",
@@ -2391,29 +3719,153 @@
 "date": "2025-03-06",
 "estimated": true
 },
+"Non-compliant|peaceworldtrustbroker": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|pedroassetmanagement": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|pelkruvilanz": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|phantominvestmentslimitedclone": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|piedraluzmonvex": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|pinnaclassts": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|pixoinvest": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|plataformaatlasinvestedlimitedclone": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|platinumstocktrade": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|podeuropeuab": {
 "date": "2026-11-11",
+"estimated": false
+},
+"Non-compliant|polnaro": {
+"date": "2026-12-22",
 "estimated": false
 },
 "Non-compliant|portafica": {
 "date": "2026-05-18",
 "estimated": true
 },
+"Non-compliant|ppcfinance": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|precisionfx": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|primedfinance": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|primenestrade": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|primexchange": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|probizmarketing": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|profarotradeclone": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|profitwaveprofitwavecorp": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|proforextradingsproforextradingsinc": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|proquantumaiproquntumai": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|provechalvo": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|pxm266": {
 "date": "2025-06-05",
 "estimated": true
+},
+"Non-compliant|quantumaiplatformsbitcoinbankspainbitcoinbankbitcoinbankespaña": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|quantumbanc": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|quantumfinancialsystemqfs": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|quantumtradingc": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|quickcoin": {
+"date": "2026-12-22",
+"estimated": false
 },
 "Non-compliant|r4mox": {
 "date": "2025-10-27",
 "estimated": true
 },
+"Non-compliant|raisegridai": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|rangoopularis": {
 "date": "2026-04-07",
 "estimated": true
 },
+"Non-compliant|rapidtrade": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|realvisionrealvpro": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|reg775": {
 "date": "2026-06-25",
 "estimated": true
+},
+"Non-compliant|renaitechai": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|rendistero": {
+"date": "2026-12-22",
+"estimated": false
 },
 "Non-compliant|renditanzia": {
 "date": "2026-11-05",
@@ -2430,6 +3882,14 @@
 "Non-compliant|reversalinvestmentgroup": {
 "date": "2026-07-13",
 "estimated": true
+},
+"Non-compliant|riquezatradewise": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|rocacrescore": {
+"date": "2026-12-22",
+"estimated": false
 },
 "Non-compliant|rsd996": {
 "date": "2026-06-25",
@@ -2450,6 +3910,10 @@
 "Non-compliant|ryr888": {
 "date": "2025-10-27",
 "estimated": true
+},
+"Non-compliant|saranditrade": {
+"date": "2026-12-22",
+"estimated": false
 },
 "Non-compliant|sdd316": {
 "date": "2026-05-04",
@@ -2475,13 +3939,37 @@
 "date": "2026-06-25",
 "estimated": true
 },
+"Non-compliant|senecaapp": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|sentinumltdbitcoinhyperltdbitcoinhyper": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|senvix": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|seriaglobal": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|sfs854": {
 "date": "2025-09-18",
 "estimated": true
 },
+"Non-compliant|siscapitalpartners": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|sjcj11": {
 "date": "2025-12-09",
 "estimated": true
+},
+"Non-compliant|skelvurizont": {
+"date": "2026-12-22",
+"estimated": false
 },
 "Non-compliant|skillnexp": {
 "date": "2025-06-13",
@@ -2489,6 +3977,22 @@
 },
 "Non-compliant|smartbitboost": {
 "date": "2026-10-30",
+"estimated": false
+},
+"Non-compliant|snorter": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|solartecna": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|sollventisclone": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|solvencydigitalmarket": {
+"date": "2026-12-22",
 "estimated": false
 },
 "Non-compliant|solvexpulse53ai": {
@@ -2503,16 +4007,136 @@
 "date": "2025-09-29",
 "estimated": true
 },
+"Non-compliant|speedbittrader": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|spiralcapitalspiralcapitalinvestment": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|spot15danrex": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|srinva": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|stabile70kinjer": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|stake09maxaltstake09maxalt": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|stamfordfinance": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|stanbicheritage": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|stardeer": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|starkfxsignal": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|staticpips": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|stdfx": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|stockcreditwallet": {
 "date": "2025-03-06",
 "estimated": true
+},
+"Non-compliant|stocket": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|stockfundsstockfundslimited": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|stockmarketanalysis": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|stocxai": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|strategicadvisers": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|streamamrix400streamamrix600": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|streamcapitalinvest": {
+"date": "2026-12-22",
+"estimated": false
 },
 "Non-compliant|streamherplexnx": {
 "date": "2026-05-18",
 "estimated": true
 },
+"Non-compliant|suisseequity": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|summitcapitalclone": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|superaisuperaiincsuperaitradinginvestmentcoltd": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|surgirux": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|swapfxtrade": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|swiftpayxchronotradex": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|swiftprotradesswiftprotradesinc": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|swifttradefx": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|swipeluxoü": {
 "date": "2026-11-18",
+"estimated": false
+},
+"Non-compliant|swiphtfx": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|swisspro24": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|swizzinvestmentoptionslimitedswizzinvestmentoptionsltdswizzinvestmentoption": {
+"date": "2026-12-22",
 "estimated": false
 },
 "Non-compliant|sxr922": {
@@ -2527,6 +4151,38 @@
 "date": "2025-06-05",
 "estimated": true
 },
+"Non-compliant|syncordnimbus": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|syndaritrader": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|synergyassets": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|tanzora": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|tarillium": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|tenability": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|terrax": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|tesorianza": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|tesorvenza": {
 "date": "2026-10-30",
 "estimated": false
@@ -2534,6 +4190,10 @@
 "Non-compliant|tmxa": {
 "date": "2025-06-05",
 "estimated": true
+},
+"Non-compliant|tmxc": {
+"date": "2026-12-22",
+"estimated": false
 },
 "Non-compliant|tnt788": {
 "date": "2025-07-31",
@@ -2543,9 +4203,77 @@
 "date": "2025-07-11",
 "estimated": true
 },
+"Non-compliant|tofroexchange": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|tpia": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|tradediamox": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|tradeespañoltradexespanoltradeespanioltradexespañol": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|tradesmartx": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|tradestate": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|tradextron": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|trading2i2spaniatrading2i2españatrading2i2espania": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|tradingeuropebvclone": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|tramovaltrion": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|triumpaccession": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|trive247": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|trustchaincapital": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|trustfxpro": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|trut88": {
 "date": "2026-06-25",
 "estimated": true
+},
+"Non-compliant|tsamarkets": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|tsqinvestmentgroupltd": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|tsvertexllc": {
+"date": "2026-12-22",
+"estimated": false
 },
 "Non-compliant|tut551": {
 "date": "2025-09-18",
@@ -2587,37 +4315,177 @@
 "date": "2026-11-11",
 "estimated": false
 },
+"Non-compliant|ubleu": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|uiu258": {
 "date": "2026-03-25",
 "estimated": true
+},
+"Non-compliant|uniontradefund": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|upfrontfxtrade": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|utbraapp": {
+"date": "2026-12-22",
+"estimated": false
 },
 "Non-compliant|uyr968fwq367": {
 "date": "2025-06-05",
 "estimated": true
 },
+"Non-compliant|valeromarkets": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|valitrax": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|valoranco": {
 "date": "2026-04-07",
 "estimated": true
 },
+"Non-compliant|valorica": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|valuemarkets": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|valutixitalia": {
 "date": "2026-10-30",
+"estimated": false
+},
+"Non-compliant|vassetmanagement": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|veloriumcapital": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|veltimoaiveltimoai": {
+"date": "2026-12-22",
 "estimated": false
 },
 "Non-compliant|veltrixmaxinvestcomayquozebercom": {
 "date": "2025-10-20",
 "estimated": true
 },
+"Non-compliant|venatrixtrader": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|venixortraderpeak": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|ventroinvestmentplatformltd": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|vestorpremier": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|vextrontradingplatform": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|vinsfx": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|voltanzaredillovoltanzaredillo": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|vortexmomentum": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|vtmarrketsltdvtmarketsltdvtmarketltdvtmarketltdvtmarkett": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|waltonmarket": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|wctpayuab": {
 "date": "2026-11-11",
+"estimated": false
+},
+"Non-compliant|wealthbullcapitals": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|wealthhorizon": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|wealthxandorin": {
+"date": "2026-12-22",
 "estimated": false
 },
 "Non-compliant|wes218": {
 "date": "2025-10-27",
 "estimated": true
 },
+"Non-compliant|westeroesallied": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|wexfordadvisoryltdclone": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|whitemintfinancialcompanysro": {
 "date": "2026-09-14",
 "estimated": true
+},
+"Non-compliant|wisefexinvest": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|wtradersllcwtraders": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|xbfuturexbglobaltradingltd": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|xbprimemarketfinancialslimited": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|xhproxhprogloballimitedxhprofxtop": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|xirominvestments": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|xmsignal": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|xnortechnologiesltdxnor": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|xoarupro": {
+"date": "2026-12-22",
+"estimated": false
 },
 "Non-compliant|xpayglobaluab": {
 "date": "2026-11-11",
@@ -2627,9 +4495,25 @@
 "date": "2026-12-10",
 "estimated": false
 },
+"Non-compliant|xtbclone": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|xtcom": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|xtradingamgai": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|xur652": {
 "date": "2025-07-31",
 "estimated": true
+},
+"Non-compliant|xyminers": {
+"date": "2026-12-22",
+"estimated": false
 },
 "Non-compliant|xzd316": {
 "date": "2026-06-25",
@@ -2679,6 +4563,26 @@
 "date": "2025-07-31",
 "estimated": true
 },
+"Non-compliant|zapsolutionseuropespzoostrike": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|zbxcappzbxzc": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|zenextradescom": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|zenithtradefinance": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|zentrixinczentrix": {
+"date": "2026-12-22",
+"estimated": false
+},
 "Non-compliant|zeriafunding": {
 "date": "2026-09-07",
 "estimated": true
@@ -2690,6 +4594,18 @@
 "Non-compliant|zgv796": {
 "date": "2025-07-11",
 "estimated": true
+},
+"Non-compliant|zirconfxlimited": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|zsysc": {
+"date": "2026-12-22",
+"estimated": false
+},
+"Non-compliant|zumotechfinance": {
+"date": "2026-12-22",
+"estimated": false
 },
 "Non-compliant|zzcoin": {
 "date": "2025-10-20",
