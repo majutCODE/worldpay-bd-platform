@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T14:08+00:00",
+ "fetched_at": "2026-12-25T14:07+00:00",
  "failures": [],
  "events": [
   {
@@ -98,11 +98,11 @@
    "title": "Blockchain Privacy for Institutions",
    "start": "2027-01-20T16:00+00:00",
    "end": "",
-   "city": "Amsterdam",
+   "city": "London",
    "venue": "",
-   "url": "https://www.meetup.com/lfdt-netherlands/events/317704588/",
+   "url": "https://www.meetup.com/lfdt-london/events/317704599/",
    "source": "Meetup",
-   "organiser": "LFDT Netherlands",
+   "organiser": "LFDT London",
    "verticals": [
     "crypto"
    ],
@@ -123,6 +123,21 @@
    ],
    "online": false,
    "image": "https://images.lumacdn.com/uploads/kv/fcc1c747-dbd5-40cf-9095-d6c7c68c4ea9.png"
+  },
+  {
+   "title": "Who Governs Blockchains? A Five-Stage Analysis of Bitcoin, Ethereum and Cardano",
+   "start": "2027-01-26T16:00+00:00",
+   "end": "",
+   "city": "Amsterdam",
+   "venue": "",
+   "url": "https://www.meetup.com/lfdt-netherlands/events/317415665/",
+   "source": "Meetup",
+   "organiser": "LFDT Netherlands",
+   "verticals": [
+    "crypto"
+   ],
+   "online": true,
+   "image": ""
   },
   {
    "title": "Crypto Drinks - Amsterdam",
