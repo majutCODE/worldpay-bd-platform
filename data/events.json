@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-25T14:07+00:00",
+ "fetched_at": "2026-12-28T17:01+00:00",
  "failures": [],
  "events": [
   {
@@ -17,21 +17,6 @@
    ],
    "online": false,
    "image": "https://images.lumacdn.com/uploads/rg/77f02b34-708b-4948-aea9-fa55b456a5ea.jpg"
-  },
-  {
-   "title": "Investor Dinner with Cyber Capital",
-   "start": "2027-01-15T18:00+00:00",
-   "end": "2027-01-15T21:00+00:00",
-   "city": "Amsterdam",
-   "venue": "",
-   "url": "https://lu.ma/crypto-drtg",
-   "source": "Luma",
-   "organiser": "CryptoCanal",
-   "verticals": [
-    "crypto"
-   ],
-   "online": false,
-   "image": "https://images.lumacdn.com/uploads/r7/ff236317-abdf-4e68-a7b8-b54272eb8f47.png"
   },
   {
    "title": "All In: Speed Dating at the Park Lane Casino",
@@ -128,11 +113,11 @@
    "title": "Who Governs Blockchains? A Five-Stage Analysis of Bitcoin, Ethereum and Cardano",
    "start": "2027-01-26T16:00+00:00",
    "end": "",
-   "city": "Amsterdam",
+   "city": "London",
    "venue": "",
-   "url": "https://www.meetup.com/lfdt-netherlands/events/317415665/",
+   "url": "https://www.meetup.com/lfdt-london/events/317415650/",
    "source": "Meetup",
-   "organiser": "LFDT Netherlands",
+   "organiser": "LFDT London",
    "verticals": [
     "crypto"
    ],
