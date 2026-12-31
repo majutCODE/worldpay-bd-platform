@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T14:46+00:00",
+ "fetched_at": "2026-12-31T20:58+00:00",
  "failures": [],
  "events": [
   {
@@ -123,6 +123,21 @@
    ],
    "online": false,
    "image": "https://images.lumacdn.com/uploads/kv/fcc1c747-dbd5-40cf-9095-d6c7c68c4ea9.png"
+  },
+  {
+   "title": "Post Quantum Cryptography Learning Group: Kickoff",
+   "start": "2027-01-21T17:00+00:00",
+   "end": "",
+   "city": "Amsterdam",
+   "venue": "",
+   "url": "https://www.meetup.com/lfdt-netherlands/events/317840859/",
+   "source": "Meetup",
+   "organiser": "LFDT Netherlands",
+   "verticals": [
+    "crypto"
+   ],
+   "online": true,
+   "image": ""
   },
   {
    "title": "Who Governs Blockchains? A Five-Stage Analysis of Bitcoin, Ethereum and Cardano",
