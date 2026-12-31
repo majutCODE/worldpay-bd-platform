@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T17:01+00:00",
+ "fetched_at": "2026-12-31T14:46+00:00",
  "failures": [],
  "events": [
   {
@@ -46,6 +46,21 @@
     "gaming"
    ],
    "online": false,
+   "image": ""
+  },
+  {
+   "title": "Faster Tokens with vLLM: Speculative Decoding and Speculators",
+   "start": "2027-01-18T17:00+00:00",
+   "end": "",
+   "city": "Amsterdam",
+   "venue": "",
+   "url": "https://www.meetup.com/ai-performance-engineering-amsterdam/events/317638230/",
+   "source": "Meetup",
+   "organiser": "AI Performance Engineering Meetup (Amsterdam)",
+   "verticals": [
+    "crypto"
+   ],
+   "online": true,
    "image": ""
   },
   {
